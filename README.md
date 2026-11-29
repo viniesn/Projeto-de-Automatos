@@ -1,4 +1,4 @@
-# AFD — Validador de datas (Tema 7)
+# AFD — Validador de datas
 
 Trabalho de Linguagens Formais e Autômatos — validação de datas no formato DD/MM/AAAA.
 
