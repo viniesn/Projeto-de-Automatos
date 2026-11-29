@@ -35,4 +35,3 @@ def validar_data(palavra: str) -> tuple[bool, list[str]]:
         caminho.append(estado)
 
     return estado in F, caminho
-
