@@ -44,6 +44,6 @@ O AFD possui 23 estados, incluindo o inicial, o final e o morto. A tabela é com
 
 ## Documentação
 
-- [Relatório do projeto](docs/relatorio.pdf) — definição formal, modelagem, tabela completa, expressão regular e testes.
-- [Diagrama do autômato](docs/diagrama.png) — representação dos 23 estados.
+- [Relatório do projeto](docs/Relatorio_leo.pdf) — definição formal, modelagem, tabela completa, expressão regular e testes.
+- [Diagrama do autômato](docs/diagrama_automato.jpeg) — representação dos 23 estados.
 - [Tabela de transições em PDF](docs/tabela_transicoes.pdf).
